@@ -205,6 +205,9 @@ jobs:
             *"opensight-opensearch"*)
               url="opensight-dev/$(basename ${{ inputs.image-url }})"
               ;;
+            *"otel-collector"*)
+              url="opensight-dev/$(basename ${{ inputs.image-url }})"
+              ;;
             *"user-management"*)
               url="opensight-dev/$(basename ${{ inputs.image-url }})"
               ;;
