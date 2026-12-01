@@ -217,6 +217,9 @@ jobs:
             *"vuln-relay"*)
               url="vuln-relay/$(basename ${{ inputs.image-url }})"
               ;;
+            *"certbot"*)
+              url="opensight-dev/$(basename ${{ inputs.image-url }})"
+              ;;
             *)
               echo "No supported service in ${{ inputs.image-url }}"
               exit 1
